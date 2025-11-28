@@ -1,0 +1,202 @@
+.main{
+    width: 1800px;
+    height: 800px;
+    background-color: black;
+    margin: auto;
+    margin-top: 100px;
+    position: relative;
+    
+    .top{
+        width: 100%;
+        height: 30%;
+        background-color: #EEF8FF;
+    }
+
+    .bottom{
+        width: 100%;
+        height: 70%;
+        background-color: #25262A;
+display: flex;
+        .left{
+            width: 50%;
+            height: 100%;
+            background-color: #3B3C42;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+
+            .profile{
+                width:100px;
+                height: 100px;
+                border-radius: 50%;
+                background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBcmfL2liSkvMLJ7KJE925MM7kSlBjx6sPRg&s");
+                background-size: cover;
+                background-position: center;
+                position: absolute;
+                top: 50px;
+                left: 50px;
+            }
+
+
+          .txt2dv{
+            width: 450px;
+            height: 350px;
+            font-size: 25px;
+          }
+           .text2{
+             font-size: 20px;
+             color: #eeeeee;
+             line-height: 1.5;
+             max-width: 420px;    
+             margin-right: 100px;
+             position:  absolute;
+             top: 150px;
+             left: 50px;
+              }
+                        .right-links{
+                                position: absolute;
+                                right: 50px;
+                                top: 50%;
+                                transform: translateY(-50%);
+                                display: flex;
+                                flex-direction: column;
+                                align-items: flex-end;
+                                gap: 10px;
+                        }
+
+                        .head{
+                                font-size: 30px;
+                                margin: 0;
+                                color: white;
+                        }
+
+                        .line1{
+                           width: 50px;
+                height: 2px;
+                background: #cccccc;
+                margin-bottom: 12px;
+                margin-right: 100px;
+                        }
+
+                        .text{
+                                display: flex;
+                                flex-direction: column;
+                                font-size: 30px;
+                                list-style: none;
+                                gap: 5px;
+                                padding: 0;
+                                margin: 0;
+                                text-align: right;
+                                margin-right: 100px;
+                                color: white;
+                        }
+            
+        }
+        .right{
+            width: 50%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 30px 0;
+            .right-content{
+                width: 100%;
+                flex: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .cols{
+                width: 90%;
+                display: flex;
+                justify-content: space-around;
+                gap: 20px;
+                align-items: flex-start;
+            }
+            .col{
+                color: #ffffff;
+                max-width: 180px;
+            }
+            .col-head{
+                font-size: 30px;
+                font-weight: bold;
+                margin: 0 0 8px 0;
+            }
+            .col-line{
+                width: 50px;
+                height: 2px;
+                background: #cccccc;
+                margin-bottom: 12px;
+            }
+            .col-list{
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                color: #cccccc;
+                font-size: 25px;
+            }
+            .newsletter-row{
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                margin-top: 10px;
+            }
+            .newsletter-row input{
+                background: transparent;
+                border: none;
+                border-bottom: 1px solid #bbb;
+                color: #fff;
+                padding: 6px 8px;
+                outline: none;
+                width: 120px;
+                font-size: 14px;
+            }
+            .newsletter-row input::placeholder{
+                color: #999;
+            }
+            .newsletter-row .send{
+                background: #fff;
+                color: #222;
+                border: none;
+                padding: 6px 8px;
+                border-radius: 4px;
+                cursor: pointer;
+                font-size: 16px;
+            }
+            .socials{
+                display: flex;
+                gap: 12px;
+                margin-top: 14px;
+            }
+            .icon{
+                width: 32px;
+                height: 32px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                background: #ffffff;
+                color: #222;
+                border-radius: 50%;
+                font-weight: bold;
+                font-size: 14px;
+            }
+            .footer-credit{
+                color: #cccccc;
+                font-size: 13px;
+                text-align: center;
+                padding-bottom: 20px;
+                font-size: 20px;
+                position: absolute;
+                bottom: 25px;
+                left: 50%;
+                transform: translate(-50%);
+            }
+        }
+    }
+}
